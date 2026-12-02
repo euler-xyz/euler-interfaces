@@ -162,7 +162,7 @@ let chains = [
     verifier: { type: 'etherscan' },
     safeBaseUrl: 'https://app.safe.global',
     safeAddressPrefix: 'arc',
-    status: 'staging',
+    status: 'production',
   },
 ];
 
